@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sayang Bumi — Website Lingkungan</title>
+  <meta name="description" content="Situs sederhana tentang lingkungan: informasi, tips ramah lingkungan, kegiatan, dan cara terlibat." />
+  <style>
+    :root{--accent:#4a6fa5;--muted:#6b7280;--bg:#f4f7fb;--card:#ffffff;--glass:rgba(255,255,255,0.75)}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.5;margin:0;background:linear-gradient(180deg,#cfe8ff,#a7d0ff);color:#072a10}
+    header{background:linear-gradient(90deg,#4a6fa5,#6b8fc9);color:#fff;padding:36px 20px}
+    .container{max-width:1000px;margin:0 auto;padding:20px}
+    h1{margin:0;font-size:1.9rem}
+    nav{margin-top:14px;display:flex;gap:12px;flex-wrap:wrap}
+    nav a{color:rgba(255,255,255,0.9);text-decoration:none;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,0.06)}
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;align-items:center}
+    .lead{font-size:1.05rem;color:#edfcea}
+    main{margin-top:18px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    @media (max-width:800px){.grid{grid-template-columns:1fr}}
+    .card{background:var(--card);padding:18px;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+    .card h2{margin-top:0}
+    ul.tips{padding-left:18px;margin:0}
+    .cta{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none}
+    footer{margin-top:26px;padding:20px;text-align:center;color:var(--muted)}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .gallery{display:flex;gap:10px;flex-wrap:wrap}
+    .photo{flex:1 0 30%;min-height:100px;border-radius:8px;overflow:hidden}
+    .photo img{width:100%;height:100%;object-fit:cover;border-radius:8px}
+    .small{font-size:.9rem;color:var(--muted)}
+    .badge{display:inline-block;padding:6px 10px;background:#e6fdf0;border-radius:999px;color:#1a2b48;font-weight:600}
+    .form-row{display:flex;gap:8px;flex-wrap:wrap}
+    input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6efe6}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container hero">
+      <div>
+        <h1>Sayang Bumi 🌱</h1>
+        <p class="lead">Situs sederhana yang menginspirasi tindakan nyata untuk lingkungan: pelajari, bertindak, dan ajak orang lain.</p>
+        <nav>
+          <a href="#about">Tentang</a>
+          <a href="#tips">Tips</a>
+          <a href="#kegiatan">Kegiatan</a>
+          <a href="#kontak">Kontak</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <section class="profile container" style="margin-top:20px;text-align:center;">
+    <img src="https://i.pinimg.com/736x/17/a4/0d/17a40dbf96837144fd96113aab48c9c1.jpg" alt="Profile" style="width:120px;height:120px;border-radius:50%;border:3px solid #4a6fa5;object-fit:cover;" />
+    <h2>Asyfa Nashwa Salsabila</h2>
+    <p class="small">Website ini dibuat untuk mengedukasi masyarakat tentang pentingnya menjaga lingkungan.</p>
+  </section>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h2>Tentang Sayang Bumi</h2>
+      <p class="small">Sayang Bumi adalah proyek komunitas kecil untuk menyebarkan pengetahuan praktis tentang pelestarian lingkungan: pengurangan sampah, hemat energi, konservasi air, dan penghijauan lokal.</p>
+      <div style="margin-top:12px">
+        <span class="badge">Visi: Bumi yang sehat</span>
+        <span style="margin-left:8px" class="badge">Misi: Edukasi & Aksi</span>
+      </div>
+    </section>
+
+    <section class="grid" style="margin-top:18px">
+      <div class="card">
+        <h2 id="tips">Tips Ramah Lingkungan</h2>
+        <ul class="tips">
+          <li>Kurangi penggunaan plastik sekali pakai — bawa tas kain dan botol minum.</li>
+          <li>Komposkan sisa makanan untuk memperbaiki kualitas tanah.</li>
+          <li>Gunakan transportasi ramah lingkungan: jalan kaki, bersepeda, atau transportasi umum.</li>
+          <li>Hemat energi: matikan lampu/perangkat saat tidak digunakan dan gunakan perangkat hemat energi.</li>
+        </ul>
+        <p style="margin-top:10px" class="small">Mulailah dari langkah kecil — dampaknya akan terasa bila dilakukan bersama.</p>
+      </div>
+
+      <div class="card">
+        <h2 id="kegiatan">Kegiatan Edukasi Lingkungan</h2>
+       <ul class="tips">
+          <li>Kegiatan di sekolah: Mengintegrasikan pendidikan lingkungan ke dalam kurikulum, seperti pelajaran tentang kebersihan, daur ulang, dan konservasi. Contohnya seperti menanam pohon, mengolah sampah menjadi kompos, atau membuat proyek penghijauan.</li>
+          <li>Kegiatan di masyarakat: Mengadakan penyuluhan, seminar, atau diskusi mengenai isu lingkungan terkini. Ini bisa dilakukan bersama dengan komunitas lokal, sekolah, atau lembaga lingkungan hidup.</li>
+          <li>Kegiatan langsung: Mengajak masyarakat untuk berpartisipasi dalam aksi nyata, seperti membersihkan sungai, menanam pohon, atau kegiatan daur ulang kreatif.</li>
+          <li>Edukasi sejak dini: Melibatkan anak-anak sejak usia dini dengan kegiatan yang menyenangkan seperti mengukur kualitas air dengan alat sederhana atau kegiatan menanam pohon di hutan. </li>
+        </ul>
+        <p style="margin-top:10px" class="small">Mulailah dari langkah kecil — dampaknya akan terasa bila dilakukan bersama.</p>
+      </div>
+    </section>
+
+    <section style="margin-top:18px" class="card">
+      <h2>Galeri & Inspirasi</h2>
+      <div class="gallery" style="margin-top:10px">
+        <div class="photo">
+          <img src="https://i.pinimg.com/736x/19/84/cd/1984cd92f5bb1e9fb821e85977b401b5.jpg" alt="Penanaman Pohon">
+        </div>
+        <div class="photo">
+          <img src="https://i.pinimg.com/1200x/21/25/ee/2125ee50f3c2b5f4d5e4d52beef22bfc.jpg" alt="Komunitas Bersih Pantai">
+        </div>
+        <div class="photo">
+          <img src="https://i.pinimg.com/736x/d2/c4/94/d2c49457d9535ad89fbfdd83ef6ffd6d.jpg" alt="Proyek Kompos">
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" class="card" style="margin-top:18px">
+      <h2>Kontak & Bergabung</h2>
+      <p class="small">Punya ide acara atau mau jadi relawan? Isi formulir singkat ini.</p>
+      <form style="margin-top:12px" onsubmit="alert('Terima kasih! Formulir terkirim.'); this.reset(); return false;">
+        <div class="form-row">
+          <input type="text" name="nama" placeholder="Nama" required />
+          <input type="email" name="email" placeholder="Email" required />
+        </div>
+        <div style="margin-top:8px">
+          <textarea name="pesan" rows="4" placeholder="Pesan / ide acara" required></textarea>
+        </div>
+        <div style="margin-top:10px">
+          <button type="submit" class="cta">Kirim</button>
+        </div>
+      </form>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> Sayang Bumi — Buat perubahan kecil, dampak besar.</p>
+      <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    </footer>
+  </main>
+</body>
+</html>
